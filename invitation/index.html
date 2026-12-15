@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#3b070b">
+<title>លី សំណាង &amp; ឡុង ចាន់ចន្ទ | ការអញ្ជើញពិធីមង្គលការ</title>
+<meta name="description" content="លិខិតអញ្ជើញពិធីមង្គលការរបស់ លី សំណាង និង ឡុង ចាន់ចន្ទ — ថ្ងៃចន្ទ ទី១៨ ខែមករា ឆ្នាំ២០២៧ រសៀលម៉ោង ៥:០០ នាទី">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%8D%3C/text%3E%3C/svg%3E">
+
+<!-- ពុម្ពអក្សរខ្មែរ (Google Fonts) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700&family=Moul&family=Battambang:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   DIGITAL KHMER WEDDING INVITATION
+   លី សំណាង  &  ឡុង ចាន់ចន្ទ  ·  18 · 01 · 2027
+   ========================================================= */
+
+:root{
+  --maroon-950:#1f0305;
+  --maroon-900:#2b0508;
+  --maroon-800:#3b070b;
+  --maroon-700:#4a0c12;
+  --maroon-600:#61141c;
+  --gold-050:#fff8e6;
+  --gold-100:#fff3cf;
+  --gold-200:#f9e3a3;
+  --gold-300:#f1cf78;
+  --gold-400:#e4b654;
+  --gold-500:#c9933a;
+  --cream:#f4e7cf;
+  --ink:#5b2416;
+  --blue:#6cc4ea;
+  --font-title:'Moul','Khmer OS Muol Light',serif;
+  --font-body:'Kantumruy Pro','Battambang','Khmer OS Battambang',sans-serif;
+  --maxw:880px;
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+
+html{ scroll-behavior:smooth; }
+
+body{
+  margin:0;
+  min-height:100dvh;
+  background:var(--maroon-800);
+  color:var(--cream);
+  font-family:var(--font-body);
+  font-weight:400;
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+}
+body.locked{ overflow:hidden; height:100dvh; }
+
+/* ពន្លឺផ្ទៃខាងក្រោយ */
+body::before{
+  content:"";
+  position:fixed; inset:0; z-index:-2;
+  background:
+    radial-gradient(1000px 560px at 50% -6%, rgba(255,205,120,.15), transparent 62%),
+    radial-gradient(760px 560px at 108% 38%, rgba(130,22,30,.55), transparent 62%),
+    radial-gradient(760px 560px at -8% 82%, rgba(130,22,30,.45), transparent 62%),
+    linear-gradient(180deg,#3b070b 0%,#4a0c12 46%,#2c0507 100%);
+}
+body::after{
+  content:"";
+  position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:.55;
+  background-image:
+    radial-gradient(rgba(255,220,150,.09) 1px, transparent 1.6px),
+    radial-gradient(rgba(255,220,150,.055) 1px, transparent 1.6px);
+  background-size:28px 28px, 28px 28px;
+  background-position:0 0, 14px 14px;
+}
+
+img{ max-width:100%; }
+button{ font-family:inherit; }
+a{ color:inherit; }
+
+.sr-only{
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+  overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;
+}
+
+/* =========================================================
+   1. COVER (ទំព័រទី១ — គម្របធៀប)
+   ========================================================= */
+.cover{
+  position:fixed; inset:0; z-index:100;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  background:
+    radial-gradient(1000px 620px at 50% 0%, rgba(255,190,110,.14), transparent 62%),
+    linear-gradient(180deg,#2a0407 0%,#3d080c 52%,#200305 100%);
+  transition:opacity .9s ease, visibility .9s ease, transform 1.1s cubic-bezier(.4,0,.2,1);
+  overflow:hidden;
+}
+.cover.is-opening{
+  opacity:0; visibility:hidden; pointer-events:none;
+  transform:scale(1.06);
+}
+
+.cover-art{
+  position:relative;
+  flex:none;
+  height:min(100vh, calc(100vw * 2720 / 1530));
+  height:min(100dvh, calc(100vw * 2720 / 1530));
+  aspect-ratio:1530 / 2720;
+  max-width:100vw;
+  box-shadow:0 34px 90px rgba(0,0,0,.65);
+}
+.cover-img{
+  width:100%; height:100%; display:block; object-fit:cover;
+  user-select:none; -webkit-user-drag:none;
+}
+
+/* ត្រាបើកធៀប — គ្រាន់តែជាប៊ូតុងថ្លានៅលើត្រាដើម */
+.seal-btn{
+  position:absolute; left:50%; top:72.8%;
+  width:21%; aspect-ratio:1;
+  transform:translate(-50%,-50%);
+  border:0; padding:0; background:transparent;
+  border-radius:50%; cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.seal-btn::before{
+  content:""; position:absolute; inset:-8%; border-radius:50%;
+  background:radial-gradient(closest-side, rgba(255,226,150,.55), rgba(255,226,150,0) 74%);
+  animation:sealPulse 2.4s ease-in-out infinite;
+}
+.seal-btn::after{
+  content:""; position:absolute; inset:-4%; border-radius:50%;
+  border:2px solid rgba(255,228,165,.7);
+  animation:sealRing 2.4s ease-out infinite;
+}
+.seal-btn:hover{ filter:brightness(1.08); }
+.seal-btn:focus-visible{ outline:3px solid var(--gold-200); outline-offset:6px; }
+.seal-btn:active{ transform:translate(-50%,-50%) scale(.96); }
+
+@keyframes sealPulse{
+  0%,100%{ transform:scale(.95); opacity:.6; }
+  50%{ transform:scale(1.09); opacity:1; }
+}
+@keyframes sealRing{
+  0%{ transform:scale(.98); opacity:.9; }
+  70%{ transform:scale(1.28); opacity:0; }
+  100%{ opacity:0; }
+}
+
+.cover-hint{
+  position:absolute; bottom:calc(14px + env(safe-area-inset-bottom)); left:50%;
+  transform:translateX(-50%);
+  margin:0; padding:8px 18px; border-radius:999px;
+  background:rgba(30,4,7,.74);
+  border:1px solid rgba(249,227,163,.35);
+  color:var(--gold-200);
+  font-size:.8rem; font-weight:500; white-space:nowrap;
+  backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+  animation:hintBreathe 2.8s ease-in-out infinite;
+  pointer-events:none; z-index:4;
+}
+.cover-hint b{ color:var(--gold-050); font-weight:700; }
+@keyframes hintBreathe{
+  0%,100%{ opacity:.72; transform:translateX(-50%) translateY(0); }
+  50%{ opacity:1; transform:translateX(-50%) translateY(-3px); }
+}
+
+/* =========================================================
+   2. MAIN / SECTIONS
+   ========================================================= */
+.main{ position:relative; overflow-x:hidden; }
+
+.section{
+  position:relative;
+  width:100%; max-width:var(--maxw);
+  margin:0 auto;
+  padding:64px 22px 52px;
+  text-align:center;
+}
+
+.eyebrow{
+  margin:0 0 10px;
+  font-family:var(--font-body);
+  font-size:clamp(.78rem, 3vw, .92rem);
+  font-weight:600;
+  letter-spacing:.22em;
+  color:var(--gold-300);
+  opacity:.95;
+}
+
+/* អក្សរមាស (ក្រាដ្យង់) */
+.gold-text{
+  background:linear-gradient(180deg,#fff7e0 0%,#f8dd97 34%,#e2b052 68%,#b97f2c 100%);
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+  filter:drop-shadow(0 3px 7px rgba(0,0,0,.5));
+}
+
+.section-title{
+  margin:2px 0 0;
+  font-family:var(--font-title);
+  font-weight:400;
+  font-size:clamp(1.4rem, 6vw, 2.4rem);
+  line-height:1.75;
+  padding:.02em .08em .14em;
+  background:linear-gradient(100deg,#fff6dc 0%,#f6d88e 25%,#fff3cf 45%,#e0ab4c 65%,#c08a33 85%,#f3d78b 100%);
+  background-size:220% auto;
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+  filter:drop-shadow(0 3px 7px rgba(0,0,0,.5));
+  animation:titleShine 8s linear infinite;
+}
+@keyframes titleShine{
+  to{ background-position:220% center; }
+}
+
+.sub{
+  margin:10px auto 0; max-width:460px;
+  font-size:clamp(.9rem, 3.4vw, 1.02rem);
+  color:#ecd9b6; opacity:.92;
+}
+
+/* គ្រឿងលម្អរចនាមាស */
+.ornament{
+  display:block; width:min(250px, 64vw); height:auto;
+  margin:12px auto 0;
+  opacity:.95;
+}
+
+/* =========================================================
+   3. HERO / WELCOME (ទំព័រទី២)
+   ========================================================= */
+.hero{ padding-top:58px; padding-bottom:64px; }
+
+.hero-title{
+  margin:0;
+  font-family:var(--font-title); font-weight:400;
+  font-size:clamp(1.15rem, 7.1vw, 2.9rem);
+  line-height:1.8;
+  padding:.02em .1em .16em;
+  background:linear-gradient(100deg,#fff6dc 0%,#f6d88e 25%,#fff3cf 45%,#e0ab4c 65%,#c08a33 85%,#f3d78b 100%);
+  background-size:220% auto;
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+  filter:drop-shadow(0 4px 9px rgba(0,0,0,.5));
+  animation:titleShine 8s linear infinite;
+}
+
+.hero-photo{
+  position:relative;
+  width:min(430px, 100%);
+  margin:30px auto 0;
+  padding:10px;
+  border-radius:28px;
+  background:linear-gradient(155deg, rgba(255,222,155,.55), rgba(140,86,30,.18) 38%, rgba(255,222,155,.48));
+  box-shadow:0 26px 56px rgba(0,0,0,.55), inset 0 0 0 1px rgba(255,255,255,.06);
+}
+.hero-photo img{
+  display:block; width:100%; height:auto;
+  border-radius:19px;
+}
+.hero-photo::after{
+  content:""; position:absolute; inset:15px; border-radius:14px;
+  box-shadow:inset 0 0 0 1px rgba(255,236,195,.35);
+  pointer-events:none;
+}
+.hero-photo .photo-glow{
+  position:absolute; left:50%; bottom:-26px; transform:translateX(-50%);
+  width:62%; height:52px; border-radius:50%;
+  background:radial-gradient(closest-side, rgba(255,205,110,.35), transparent 75%);
+  filter:blur(6px); pointer-events:none;
+}
+
+.names{
+  display:flex; flex-direction:column; align-items:center; gap:2px;
+  margin-top:42px;
+}
+.name{
+  margin:0;
+  font-family:var(--font-title); font-weight:400;
+  font-size:clamp(1.45rem, 6.8vw, 2.35rem);
+  line-height:1.75;
+  padding:.02em .1em .14em;
+  background:linear-gradient(180deg,#fff7e0 0%,#f8dd97 34%,#e2b052 68%,#b97f2c 100%);
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+  filter:drop-shadow(0 3px 7px rgba(0,0,0,.5));
+}
+.amp{
+  font-family:var(--font-title);
+  font-size:clamp(.95rem, 3.8vw, 1.2rem);
+  line-height:1.9;
+  color:var(--gold-300); opacity:.95;
+  letter-spacing:.08em;
+}
+
+.date-chip{
+  display:inline-flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:4px 12px;
+  margin-top:22px; padding:10px 22px;
+  border-radius:999px;
+  border:1px solid rgba(241,207,120,.42);
+  background:rgba(38,6,9,.55);
+  color:var(--gold-100);
+  font-size:clamp(.82rem, 3.2vw, .95rem); font-weight:500;
+  box-shadow:inset 0 1px 0 rgba(255,235,190,.12), 0 10px 24px rgba(0,0,0,.3);
+}
+.date-chip .dot{ color:var(--gold-400); }
+
+/* ឌីសតន្ត្រី (បើកចំរៀង) */
+.vinyl-btn{
+  display:inline-flex; flex-direction:column; align-items:center; gap:9px;
+  margin-top:28px; padding:0; border:0; background:none; cursor:pointer;
+  color:var(--gold-200); font-size:.86rem; font-weight:600;
+  transition:transform .25s ease;
+}
+.vinyl-btn:hover{ transform:translateY(-3px); }
+.vinyl-btn:focus-visible{ outline:2px solid var(--gold-300); outline-offset:8px; border-radius:14px; }
+
+.vinyl{
+  position:relative; width:72px; height:72px; border-radius:50%;
+  display:grid; place-items:center;
+  background:conic-gradient(from 0deg,#1c1c1c,#2e2e2e 18%,#101010 38%,#2b2b2b 58%,#141414 78%,#1c1c1c);
+  box-shadow:0 8px 22px rgba(0,0,0,.55), inset 0 0 0 2px rgba(255,255,255,.06), 0 0 0 5px rgba(241,207,120,.12);
+}
+.vinyl::before{
+  content:""; position:absolute; inset:7px; border-radius:50%;
+  background:repeating-radial-gradient(circle, rgba(255,255,255,.09) 0 1px, transparent 1px 5px);
+}
+.vinyl::after{
+  content:""; position:relative; width:26px; height:26px; border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, #ffe9b0, #e8b654 46%, #a8701e);
+  box-shadow:inset 0 0 0 3px #5b2a10;
+}
+.vinyl-btn.playing .vinyl,
+.music-fab.playing .fab-disc{
+  animation:spin 3.2s linear infinite;
+}
+@keyframes spin{ to{ transform:rotate(360deg); } }
+
+/* សញ្ញារំកិលចុះក្រោម */
+.scroll-cue{
+  display:inline-flex; flex-direction:column; align-items:center; gap:2px;
+  margin-top:34px; text-decoration:none;
+  color:var(--gold-300); font-size:.76rem; opacity:.85;
+  letter-spacing:.05em;
+}
+.scroll-cue svg{ width:22px; height:22px; animation:cueBob 1.8s ease-in-out infinite; }
+@keyframes cueBob{
+  0%,100%{ transform:translateY(0); opacity:.6; }
+  50%{ transform:translateY(6px); opacity:1; }
+}
+
+/* =========================================================
+   4. LETTER (លិខិតអញ្ជើញ)
+   ========================================================= */
+.letter-card{
+  position:relative;
+  margin:26px auto 0;
+  max-width:640px;
+  padding:9px;
+  border-radius:26px;
+  background:linear-gradient(155deg, rgba(255,222,155,.5), rgba(140,86,30,.16) 40%, rgba(255,222,155,.42));
+  box-shadow:0 26px 56px rgba(0,0,0,.55);
+  cursor:zoom-in;
+  transition:transform .35s ease;
+}
+.letter-card:hover{ transform:translateY(-4px); }
+.letter-card img{
+  display:block; width:100%; height:auto;
+  border-radius:19px;
+}
+.card-hint{
+  display:block; margin-top:12px;
+  font-size:.78rem; color:var(--gold-300); opacity:.8;
+  letter-spacing:.04em;
+}
+
+/* =========================================================
+   5. COUNTDOWN (រាប់ថយក្រោយ)
+   ========================================================= */
+.countdown-sec{ padding-top:170px; }
+
+.lanterns{
+  position:absolute; left:0; right:0; top:0; height:158px;
+  overflow:hidden; pointer-events:none;
+}
+.lantern{
+  position:absolute; top:0; left:var(--x, 10%);
+  width:44px; transform-origin:top center;
+  animation:sway var(--d, 3.8s) ease-in-out infinite alternate;
+  animation-delay:var(--dl, 0s);
+}
+.lantern::before{
+  content:""; display:block; width:1px; height:var(--h, 60px);
+  margin:0 auto;
+  background:linear-gradient(180deg, rgba(241,207,120,0), rgba(241,207,120,.85));
+}
+.lantern-body{
+  display:block; position:relative;
+  width:44px; height:52px;
+  border-radius:48% 48% 44% 44% / 42% 42% 54% 54%;
+  background:
+    repeating-linear-gradient(90deg, rgba(60,0,0,.14) 0 1px, transparent 1px 9px),
+    radial-gradient(ellipse at 32% 28%, #ffc27a 0%, #f56a3f 34%, #d2331f 70%, #8e1410 100%);
+  box-shadow:inset -7px 0 12px rgba(0,0,0,.3), inset 6px 5px 12px rgba(255,215,160,.35), 0 0 26px rgba(255,110,50,.45);
+}
+.lantern-body::before,
+.lantern-body::after{
+  content:""; position:absolute; left:50%; transform:translateX(-50%);
+  width:20px; height:5px; border-radius:2px;
+  background:linear-gradient(180deg,#ffe9b0,#c9933a);
+}
+.lantern-body::before{ top:-4px; }
+.lantern-body::after{ bottom:-4px; }
+.lantern-tassel{
+  display:block; width:2px; height:14px; margin:7px auto 0;
+  background:linear-gradient(180deg,#f1cf78,#c9933a);
+  position:relative;
+}
+.lantern-tassel::after{
+  content:""; position:absolute; left:50%; bottom:-5px; transform:translateX(-50%);
+  width:7px; height:7px; border-radius:50%;
+  background:#e4b654; box-shadow:0 0 8px rgba(255,210,120,.7);
+}
+@keyframes sway{
+  from{ transform:rotate(-4.5deg); }
+  to{ transform:rotate(4.5deg); }
+}
+
+.countdown{
+  display:flex; align-items:flex-start; justify-content:center;
+  gap:clamp(5px, 2vw, 12px);
+  margin-top:26px;
+}
+.cd-unit{
+  position:relative;
+  min-width:clamp(64px, 19vw, 106px);
+  padding:16px 6px 12px;
+  border-radius:18px;
+  background:linear-gradient(180deg, rgba(108,23,31,.86), rgba(50,8,12,.92));
+  border:1px solid rgba(241,207,120,.42);
+  box-shadow:0 14px 30px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,235,190,.18);
+}
+.cd-unit::before{
+  content:""; position:absolute; inset:5px; border-radius:13px;
+  border:1px solid rgba(241,207,120,.14); pointer-events:none;
+}
+.cd-num{
+  display:block;
+  font-family:var(--font-body); font-weight:700;
+  font-size:clamp(1.45rem, 6.2vw, 2.35rem);
+  line-height:1.25;
+  color:var(--gold-100);
+  font-variant-numeric:tabular-nums;
+  text-shadow:0 0 20px rgba(255,205,110,.5);
+}
+.cd-label{
+  display:block; margin-top:3px;
+  font-size:clamp(.68rem, 2.8vw, .82rem);
+  font-weight:500; color:var(--gold-300); letter-spacing:.05em;
+}
+.cd-colon{
+  padding-top:10px;
+  font-family:var(--font-body); font-weight:700;
+  font-size:clamp(1.1rem, 4.6vw, 1.8rem);
+  color:var(--gold-300); opacity:.75;
+}
+.cd-msg{
+  margin:20px auto 0; max-width:440px;
+  font-family:var(--font-title); font-size:clamp(1rem, 4vw, 1.25rem);
+  color:var(--gold-100); line-height:1.8;
+}
+.date-line{
+  margin:20px auto 0;
+  font-size:clamp(.84rem, 3.2vw, .96rem);
+  color:#ecd9b6; opacity:.9;
+}
+
+/* =========================================================
+   6. GALLERY (រូបថតអនុស្សាវរីយ៍)
+   ========================================================= */
+.gallery{
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:14px;
+  margin-top:26px;
+}
+.g-item{
+  position:relative; margin:0; padding:0;
+  border-radius:20px; overflow:hidden;
+  border:1px solid rgba(241,207,120,.38);
+  box-shadow:0 16px 36px rgba(0,0,0,.48);
+  background:#280507;
+  cursor:zoom-in;
+}
+.g-item.wide{ grid-column:1 / -1; }
+.g-item img{
+  display:block; width:100%; height:auto;
+  transition:transform .9s cubic-bezier(.2,.7,.2,1), filter .5s;
+}
+.g-item::after{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg, transparent 58%, rgba(18,2,4,.5));
+  opacity:.9;
+}
+.g-item:hover img{ transform:scale(1.06); }
+.g-item:focus-visible{ outline:2px solid var(--gold-300); outline-offset:3px; }
+.g-tag{
+  position:absolute; left:14px; bottom:12px; z-index:2;
+  font-size:.72rem; letter-spacing:.14em; color:var(--gold-100);
+  text-shadow:0 2px 6px rgba(0,0,0,.6);
+}
+
+/* =========================================================
+   7. NAMES DESIGN (ឈ្មោះគូស្នេហ៍ — fullnamedesign)
+   ========================================================= */
+.names-art{
+  position:relative;
+  margin:26px auto 0;
+  max-width:720px;
+  padding:10px;
+  border-radius:24px;
+  background:linear-gradient(155deg, rgba(255,222,155,.5), rgba(140,86,30,.16) 40%, rgba(255,222,155,.42));
+  box-shadow:0 26px 56px rgba(0,0,0,.55);
+}
+.names-art img{
+  display:block; width:100%; height:auto;
+  border-radius:16px;
+}
+.names-art .bfly{ z-index:3; }
+.names-caption{
+  margin:22px auto 0;
+  font-size:clamp(.85rem, 3.2vw, .98rem);
+  color:#ecd9b6;
+}
+.names-caption b{ color:var(--gold-200); font-weight:600; }
+
+/* =========================================================
+   8. PROGRAM (កម្មវិធី)
+   ========================================================= */
+.timeline{
+  list-style:none;
+  margin:28px auto 0; padding:0 0 0 28px;
+  max-width:470px; position:relative; text-align:left;
+}
+.timeline::before{
+  content:""; position:absolute; left:7px; top:8px; bottom:8px; width:1.5px;
+  background:linear-gradient(180deg, rgba(241,207,120,.1), rgba(241,207,120,.7) 14%, rgba(241,207,120,.7) 86%, rgba(241,207,120,.1));
+}
+.tl-item{ position:relative; padding-bottom:24px; }
+.tl-item:last-child{ padding-bottom:0; }
+.tl-dot{
+  position:absolute; left:-27.5px; top:7px;
+  width:15px; height:15px; border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, #fff3cf, #e4b654 55%, #a8701e);
+  box-shadow:0 0 0 4px rgba(228,182,84,.14), 0 0 14px rgba(255,210,120,.55);
+}
+.tl-time{
+  font-weight:700; font-size:.95rem; color:var(--gold-200);
+  letter-spacing:.02em;
+}
+.tl-text{
+  margin-top:2px; font-size:.97rem; color:#f3e5cf; opacity:.94;
+}
+
+/* =========================================================
+   9. VENUE (ទីតាំង)
+   ========================================================= */
+.venue-card{
+  position:relative;
+  margin:26px auto 0; max-width:540px;
+  padding:30px 24px 28px;
+  border-radius:24px;
+  background:linear-gradient(180deg, #f6ead2 0%, #e9d5b0 100%);
+  color:var(--ink);
+  box-shadow:0 24px 48px rgba(0,0,0,.5);
+}
+.venue-card::before{
+  content:""; position:absolute; inset:9px; border-radius:17px;
+  border:1px solid rgba(123,52,20,.28); pointer-events:none;
+}
+.venue-icon{
+  width:54px; height:54px; margin:0 auto 8px;
+  display:grid; place-items:center;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, #ffe9b0, #e4b654 60%, #b9832f);
+  color:#5b2416;
+  box-shadow:0 8px 18px rgba(120,60,10,.35), inset 0 1px 0 rgba(255,255,255,.6);
+}
+.venue-icon svg{ width:26px; height:26px; }
+.venue-name{
+  margin:4px 0 0;
+  font-family:var(--font-title); font-weight:400;
+  font-size:clamp(1.15rem, 4.8vw, 1.5rem);
+  line-height:1.8; color:#7a2e12;
+}
+.venue-addr{
+  margin:6px auto 0; max-width:380px;
+  font-size:.9rem; color:#6d3a20; opacity:.92;
+}
+.venue-time{
+  display:inline-block;
+  margin-top:14px; padding:7px 16px;
+  border-radius:999px;
+  background:rgba(122,46,18,.09);
+  border:1px dashed rgba(122,46,18,.35);
+  font-size:.84rem; font-weight:600; color:#6d2c10;
+}
+.venue-actions{
+  margin-top:20px;
+  display:flex; flex-wrap:wrap; justify-content:center; gap:10px;
+}
+
+.btn-gold{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  padding:13px 26px; border:0; border-radius:999px; cursor:pointer;
+  font-family:var(--font-body); font-weight:700;
+  font-size:.94rem; text-decoration:none; color:#3b1c05;
+  background:linear-gradient(180deg,#ffe9b0 0%,#f1cf78 46%,#d6a548 100%);
+  box-shadow:0 12px 26px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.65);
+  transition:transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.btn-gold:hover{ transform:translateY(-2px); filter:brightness(1.04); }
+.btn-gold:active{ transform:translateY(0); }
+.btn-gold:focus-visible{ outline:2px solid var(--gold-100); outline-offset:3px; }
+.btn-gold svg{ width:18px; height:18px; }
+
+.map-frame{
+  position:relative;
+  margin:20px auto 0; max-width:540px;
+  border-radius:22px; overflow:hidden;
+  border:1px solid rgba(241,207,120,.4);
+  box-shadow:0 18px 40px rgba(0,0,0,.45);
+  background:#2b0508;
+}
+.map-frame iframe{
+  display:block; width:100%; height:280px; border:0;
+  filter:saturate(.92) contrast(1.02);
+}
+
+/* =========================================================
+   10. WISHES (ផ្ញើពរជ័យ)
+   ========================================================= */
+.wish-form{
+  display:flex; flex-direction:column; gap:10px;
+  max-width:470px; margin:26px auto 0;
+}
+.wish-form input,
+.wish-form textarea{
+  width:100%;
+  padding:13px 16px;
+  border-radius:14px;
+  border:1px solid rgba(241,207,120,.4);
+  background:rgba(30,5,8,.62);
+  color:var(--cream);
+  font-family:var(--font-body); font-size:.95rem;
+  outline:none;
+  transition:border-color .25s ease, box-shadow .25s ease;
+}
+.wish-form textarea{ min-height:96px; resize:vertical; }
+.wish-form input::placeholder,
+.wish-form textarea::placeholder{ color:rgba(244,231,207,.5); }
+.wish-form input:focus,
+.wish-form textarea:focus{
+  border-color:var(--gold-300);
+  box-shadow:0 0 0 3px rgba(241,207,120,.15);
+}
+.wish-list{
+  display:grid; gap:12px;
+  max-width:470px; margin:22px auto 0;
+}
+.wish-card{
+  text-align:left;
+  padding:14px 16px;
+  border-radius:16px;
+  background:linear-gradient(180deg, rgba(246,234,210,.97), rgba(232,213,178,.97));
+  color:var(--ink);
+  border-left:4px solid #d6a548;
+  box-shadow:0 10px 26px rgba(0,0,0,.35);
+  animation:pop .45s ease;
+}
+.wish-name{ font-weight:700; font-size:.88rem; color:#7a2e12; }
+.wish-msg{ margin:6px 0 0; font-size:.92rem; line-height:1.75; }
+@keyframes pop{
+  from{ opacity:0; transform:translateY(10px) scale(.97); }
+  to{ opacity:1; transform:none; }
+}
+
+/* =========================================================
+   11. FOOTER
+   ========================================================= */
+.footer{
+  position:relative;
+  text-align:center;
+  padding:56px 22px calc(46px + env(safe-area-inset-bottom));
+  max-width:var(--maxw); margin:0 auto;
+}
+.footer::before{
+  content:""; position:absolute; left:12%; right:12%; top:14px; height:1px;
+  background:linear-gradient(90deg, transparent, rgba(241,207,120,.5), transparent);
+}
+.footer-thanks{ margin:6px 0 0; font-size:.94rem; color:#ecd9b6; }
+.footer-names{
+  margin:14px 0 0;
+  font-family:var(--font-title); font-weight:400;
+  font-size:clamp(1.2rem, 5vw, 1.7rem); line-height:1.8;
+  padding:.02em .1em .12em;
+  background:linear-gradient(180deg,#fff7e0 0%,#f8dd97 34%,#e2b052 68%,#b97f2c 100%);
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+  filter:drop-shadow(0 3px 7px rgba(0,0,0,.5));
+}
+.footer-date{
+  margin:6px 0 0;
+  font-size:.84rem; letter-spacing:.3em; color:var(--gold-300);
+}
+.footer-heart{
+  margin:22px 0 0; font-size:.76rem; color:#d9bf95; opacity:.75;
+}
+.footer-heart span{ color:#ff8fa3; }
+
+/* =========================================================
+   12. DECORATIVE FLYING THINGS (butterfly · flower · petal · sparkle)
+   ========================================================= */
+.bfly{
+  position:absolute; left:var(--x, 50%); top:var(--y, 50%);
+  width:calc(46px * var(--s, 1));
+  aspect-ratio:64 / 56;
+  z-index:3; pointer-events:none;
+  color:var(--bc, var(--blue));
+  animation:flutter var(--dur, 10s) ease-in-out infinite;
+  animation-delay:var(--dl, 0s);
+  will-change:transform;
+  filter:drop-shadow(0 5px 7px rgba(0,0,0,.35));
+}
+.bfly svg{ width:100%; height:100%; display:block; overflow:visible; }
+.bfly .wing{
+  transform-box:view-box;
+  transform-origin:32px 28px;
+  animation:flap .36s ease-in-out infinite alternate;
+}
+@keyframes flap{
+  from{ transform:scaleX(1); }
+  to{ transform:scaleX(.52); }
+}
+@keyframes flutter{
+  0%,100%{ transform:translate3d(0,0,0) rotate(-8deg); }
+  25%{ transform:translate3d(20px,-26px,0) rotate(8deg); }
+  50%{ transform:translate3d(-12px,-46px,0) rotate(-6deg); }
+  75%{ transform:translate3d(-26px,-16px,0) rotate(10deg); }
+}
+
+.flower{
+  position:absolute; left:var(--x, 50%); top:var(--y, 50%);
+  width:calc(58px * var(--s, 1));
+  z-index:2; pointer-events:none;
+  color:var(--c, #ffa8c0);
+  opacity:.88;
+  animation:flowerSway var(--d, 8s) ease-in-out infinite;
+  filter:drop-shadow(0 6px 10px rgba(0,0,0,.32));
+}
+.flower svg{ width:100%; height:auto; display:block; }
+@keyframes flowerSway{
+  0%,100%{ transform:rotate(-8deg) translateY(0); }
+  50%{ transform:rotate(8deg) translateY(-8px); }
+}
+
+/* ស្រទាប់ផ្កាស្លឹកឈើរលាស់ */
+#petals{
+  position:fixed; inset:0; z-index:40;
+  pointer-events:none; overflow:hidden;
+}
+.petal{
+  position:absolute; top:-8vh; left:var(--x, 50%);
+  width:var(--s, 14px); height:calc(var(--s, 14px) * .8);
+  border-radius:150% 0 150% 0;
+  opacity:0;
+  filter:drop-shadow(0 2px 3px rgba(0,0,0,.22));
+  animation:petalFall var(--d, 12s) linear infinite;
+  animation-delay:var(--dl, 0s);
+  will-change:transform;
+}
+@keyframes petalFall{
+  0%{ transform:translate3d(0,-8vh,0) rotate(0deg); opacity:0; }
+  8%{ opacity:.9; }
+  90%{ opacity:.85; }
+  100%{ transform:translate3d(var(--dx, 40px), 112vh, 0) rotate(var(--rot, 560deg)); opacity:0; }
+}
+
+#sparkles, #coverSparkles{
+  position:fixed; inset:0; z-index:30;
+  pointer-events:none; overflow:hidden;
+}
+#coverSparkles{ z-index:2; }
+.sparkle{
+  position:absolute;
+  width:var(--s, 10px); height:var(--s, 10px);
+  background:radial-gradient(circle, #fff8e0 0%, #f8d98a 45%, rgba(248,217,138,0) 72%);
+  clip-path:polygon(50% 0%, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0% 50%, 39% 39%);
+  opacity:0;
+  animation:twinkle var(--d, 3s) ease-in-out infinite;
+  animation-delay:var(--dl, 0s);
+}
+@keyframes twinkle{
+  0%,100%{ opacity:0; transform:scale(.3) rotate(0deg); }
+  50%{ opacity:1; transform:scale(1) rotate(90deg); }
+}
+
+/* =========================================================
+   13. MUSIC FAB · TOAST · LIGHTBOX
+   ========================================================= */
+.music-fab{
+  position:fixed; right:14px;
+  bottom:calc(14px + env(safe-area-inset-bottom));
+  z-index:60;
+  width:54px; height:54px; padding:0;
+  border-radius:50%;
+  border:1px solid rgba(241,207,120,.6);
+  background:radial-gradient(circle at 35% 30%, #5c1219, #32070b);
+  box-shadow:0 10px 24px rgba(0,0,0,.5);
+  display:grid; place-items:center;
+  cursor:pointer;
+  opacity:0; transform:translateY(18px); pointer-events:none;
+  transition:opacity .5s ease, transform .5s ease, filter .25s ease;
+}
+body.opened .music-fab{ opacity:1; transform:none; pointer-events:auto; }
+.music-fab:hover{ filter:brightness(1.12); }
+.music-fab:focus-visible{ outline:2px solid var(--gold-200); outline-offset:3px; }
+.fab-disc{
+  position:relative; width:38px; height:38px; border-radius:50%;
+  display:grid; place-items:center;
+  background:conic-gradient(from 0deg,#1c1c1c,#2e2e2e 18%,#101010 38%,#2b2b2b 58%,#141414 78%,#1c1c1c);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+}
+.fab-disc::before{
+  content:"♪";
+  position:relative;
+  width:18px; height:18px; border-radius:50%;
+  display:grid; place-items:center;
+  background:radial-gradient(circle at 35% 30%, #ffe9b0, #e8b654 50%, #a8701e);
+  color:#4a2008; font-size:11px; font-weight:700; line-height:1;
+}
+
+.toast{
+  position:fixed; left:50%; bottom:88px;
+  transform:translate(-50%, 16px);
+  z-index:210;
+  max-width:90vw;
+  padding:11px 20px;
+  border-radius:999px;
+  background:rgba(28,4,7,.94);
+  border:1px solid rgba(241,207,120,.5);
+  color:var(--gold-100);
+  font-size:.86rem; text-align:center;
+  opacity:0; pointer-events:none;
+  transition:opacity .35s ease, transform .35s ease;
+  box-shadow:0 12px 30px rgba(0,0,0,.5);
+}
+.toast.show{ opacity:1; transform:translate(-50%, 0); }
+
+.lightbox{
+  position:fixed; inset:0; z-index:200;
+  display:grid; place-items:center;
+  padding:18px;
+  background:rgba(12,2,3,.93);
+  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  opacity:0; visibility:hidden;
+  transition:opacity .3s ease, visibility .3s ease;
+}
+.lightbox.open{ opacity:1; visibility:visible; }
+.lightbox img{
+  max-width:100%; max-height:86dvh;
+  border-radius:16px;
+  border:1px solid rgba(241,207,120,.35);
+  box-shadow:0 30px 80px rgba(0,0,0,.7);
+  object-fit:contain;
+}
+.lb-close{
+  position:absolute; top:calc(12px + env(safe-area-inset-top)); right:16px;
+  width:44px; height:44px; border-radius:50%;
+  border:1px solid rgba(241,207,120,.5);
+  background:rgba(60,10,14,.88);
+  color:var(--gold-200);
+  font-size:1.3rem; line-height:1;
+  display:grid; place-items:center; cursor:pointer;
+}
+.lb-close:hover{ filter:brightness(1.15); }
+.lb-close:focus-visible{ outline:2px solid var(--gold-200); outline-offset:3px; }
+
+/* =========================================================
+   14. SCROLL REVEAL
+   ========================================================= */
+.reveal{
+  opacity:0; transform:translateY(30px);
+  transition:opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1);
+  transition-delay:var(--rd, 0s);
+}
+.reveal.in-view{ opacity:1; transform:none; }
+
+/* =========================================================
+   15. RESPONSIVE
+   ========================================================= */
+@media (max-width:560px){
+  .section{ padding:54px 18px 44px; }
+  .countdown-sec{ padding-top:150px; }
+  .gallery{ gap:10px; }
+  .venue-card{ padding:26px 16px 24px; }
+  .hero-photo{ padding:8px; }
+  .names{ margin-top:36px; }
+  .cover-hint{ font-size:.72rem; padding:7px 14px; }
+}
+
+@media (max-width:380px){
+  .cd-colon{ display:none; }
+  .countdown{ gap:6px; }
+}
+
+/* =========================================================
+   16. ACCESSIBILITY — reduced motion
+   ========================================================= */
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+    scroll-behavior:auto !important;
+  }
+  .reveal{ opacity:1 !important; transform:none !important; }
+  #petals{ display:none; }
+}
+</style>
+<noscript>
+  <style>
+    #cover{ display:none !important; }
+    body.locked{ overflow:auto !important; height:auto !important; }
+    .reveal{ opacity:1 !important; transform:none !important; }
+  </style>
+</noscript>
+</head>
+
+<body class="locked">
+
+<!-- =========================================================
+     COVER · ទំព័រទី១ — សូមចុចលើត្រា «បើកធៀប»
+     ========================================================= -->
+<section class="cover" id="cover" aria-label="គម្របធៀប">
+  <div id="coverSparkles" aria-hidden="true"></div>
+
+  <!-- មេអំប៉ៅហោះលើគម្រប -->
+  <span class="bfly" style="--x:7%;--y:15%;--s:1.05;--dur:11s;--dl:-2s;--bc:#6cc4ea" aria-hidden="true">
+    <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+  </span>
+  <span class="bfly" style="--x:88%;--y:26%;--s:.85;--dur:9s;--dl:-5s;--bc:#f0c76b" aria-hidden="true">
+    <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+  </span>
+  <span class="bfly" style="--x:86%;--y:72%;--s:.7;--dur:13s;--dl:-7s;--bc:#ffb3c7" aria-hidden="true">
+    <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+  </span>
+
+  <div class="cover-art">
+    <img class="cover-img" src="assets/cover.jpg"
+         alt="សិរីមង្គលអាពាហ៍ពិព័រ — លី សំណាង និង ឡុង ចាន់ចន្ទ"
+         width="1300" height="2311" fetchpriority="high">
+    <button class="seal-btn" id="openInvite" type="button" aria-label="បើកធៀប — ចុចដើម្បីបើកការអញ្ជើញ"></button>
+  </div>
+
+  <p class="cover-hint">ចុចលើត្រា <b>«បើកធៀប»</b> ដើម្បីចូលមើលការអញ្ជើញ</p>
+</section>
+
+<!-- =========================================================
+     MAIN CONTENT
+     ========================================================= -->
+<main class="main" id="main">
+
+  <!-- =========================
+       1) HERO / WELCOME
+       ========================= -->
+  <section class="section hero" id="welcome">
+
+    <!-- ផ្កា និងមេអំប៉ៅលម្អ -->
+    <span class="flower" style="--x:2%;--y:1%;--s:.75;--c:#ff9fb8;--d:8s" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><g fill="currentColor"><ellipse cx="32" cy="15" rx="7.5" ry="12"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(72 32 32)"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(144 32 32)"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(216 32 32)"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(288 32 32)"/></g><circle cx="32" cy="32" r="5.5" fill="#ffd98a"/></svg>
+    </span>
+    <span class="bfly" style="--x:82%;--y:14%;--s:.95;--dur:10s;--dl:-3s;--bc:#6cc4ea" aria-hidden="true">
+      <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </span>
+    <span class="bfly" style="--x:12%;--y:63%;--s:.7;--dur:12s;--dl:-6s;--bc:#f0c76b" aria-hidden="true">
+      <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </span>
+
+    <p class="eyebrow reveal">សូមស្វាគមន៍</p>
+    <h1 class="hero-title reveal" style="--rd:.06s">សិរីមង្គលអាពាហ៍ពិព័រ</h1>
+
+    <!-- គ្រឿងលម្អមាស -->
+    <svg class="ornament reveal" style="--rd:.12s" viewBox="0 0 320 32" fill="none" aria-hidden="true">
+      <path d="M4 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <path d="M220 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <g stroke="#ecc573" stroke-width="1.5" stroke-linecap="round">
+        <path d="M100 16c10 0 12-9 21-9 7 0 9 6 4 8-4 2-8-2-4-5"/>
+        <path d="M220 16c-10 0-12-9-21-9-7 0-9 6-4 8 4 2 8-2 4-5"/>
+        <path d="M112 16c7 6 16 8 24 3"/>
+        <path d="M208 16c-7 6-16 8-24 3"/>
+      </g>
+      <path d="M160 3l7 13-7 13-7-13z" fill="#ecc573"/>
+      <circle cx="160" cy="16" r="2.6" fill="#fff3cf"/>
+      <circle cx="143" cy="16" r="1.5" fill="#ecc573"/>
+      <circle cx="177" cy="16" r="1.5" fill="#ecc573"/>
+    </svg>
+
+    <figure class="hero-photo reveal" style="--rd:.16s; margin-bottom:0">
+      <img src="assets/photo1.jpg" alt="លី សំណាង និង ឡុង ចាន់ចន្ទ" width="1312" height="1199">
+      <span class="photo-glow" aria-hidden="true"></span>
+    </figure>
+
+    <div class="names reveal" style="--rd:.1s">
+      <h2 class="name">លី សំណាង</h2>
+      <span class="amp">និង</span>
+      <h2 class="name">ឡុង ចាន់ចន្ទ</h2>
+    </div>
+
+    <div class="date-chip reveal" style="--rd:.14s">
+      <span>ថ្ងៃចន្ទ ទី១៨ ខែមករា ឆ្នាំ២០២៧</span>
+      <span class="dot" aria-hidden="true">✦</span>
+      <span>រសៀល ៥:០០ នាទី</span>
+    </div>
+
+    <!-- 🎵 ដាក់ឯកសារចំរៀងនៅ assets/music.mp3 -->
+    <button class="vinyl-btn reveal" style="--rd:.18s" type="button" data-music aria-label="បើក ឬបិទចំរៀង">
+      <span class="vinyl" aria-hidden="true"></span>
+      <span>បើកចំរៀង</span>
+    </button>
+
+    <a class="scroll-cue reveal" style="--rd:.2s" href="#letter" aria-label="រំកិលចុះក្រោម">
+      <span>រំកិលចុះក្រោម</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- =========================
+       2) LETTER · លិខិតអញ្ជើញ
+       ========================= -->
+  <section class="section letter" id="letter">
+    <p class="eyebrow reveal">លិខិតអញ្ជើញ</p>
+    <h2 class="section-title reveal" style="--rd:.05s">សិរីមង្គលអាពាហ៍ពិព័រ</h2>
+    <svg class="ornament reveal" style="--rd:.1s" viewBox="0 0 320 32" fill="none" aria-hidden="true">
+      <path d="M4 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <path d="M220 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <g stroke="#ecc573" stroke-width="1.5" stroke-linecap="round">
+        <path d="M100 16c10 0 12-9 21-9 7 0 9 6 4 8-4 2-8-2-4-5"/>
+        <path d="M220 16c-10 0-12-9-21-9-7 0-9 6-4 8 4 2 8-2 4-5"/>
+        <path d="M112 16c7 6 16 8 24 3"/>
+        <path d="M208 16c-7 6-16 8-24 3"/>
+      </g>
+      <path d="M160 3l7 13-7 13-7-13z" fill="#ecc573"/>
+      <circle cx="160" cy="16" r="2.6" fill="#fff3cf"/>
+      <circle cx="143" cy="16" r="1.5" fill="#ecc573"/>
+      <circle cx="177" cy="16" r="1.5" fill="#ecc573"/>
+    </svg>
+
+    <figure class="letter-card zoomable reveal" style="--rd:.12s" tabindex="0" role="button" aria-label="ចុចដើម្បីពង្រីកលិខិតអញ្ជើញ">
+      <img src="assets/letter.jpg" loading="lazy"
+           alt="លិខិតអញ្ជើញពិធីមង្គលការ — សិរីមង្គលអាពាហ៍ពិព័រ លី សំណាង និង ឡុង ចាន់ចន្ទ"
+           width="1400" height="1444">
+    </figure>
+    <span class="card-hint reveal">ចុចលើលិខិតដើម្បីពង្រីក</span>
+  </section>
+
+  <!-- =========================
+       3) COUNTDOWN · រាប់ថយក្រោយ
+       ========================= -->
+  <section class="section countdown-sec" id="countdown-sec">
+    <!-- គោមចង្កៀង -->
+    <div class="lanterns" aria-hidden="true">
+      <div class="lantern" style="--x:7%;--h:50px;--d:3.6s;--dl:-.4s"><span class="lantern-body"></span><span class="lantern-tassel"></span></div>
+      <div class="lantern" style="--x:26%;--h:86px;--d:4.3s;--dl:-1.6s"><span class="lantern-body"></span><span class="lantern-tassel"></span></div>
+      <div class="lantern" style="--x:72%;--h:70px;--d:3.9s;--dl:-2.4s"><span class="lantern-body"></span><span class="lantern-tassel"></span></div>
+      <div class="lantern" style="--x:84%;--h:44px;--d:4.7s;--dl:-1s"><span class="lantern-body"></span><span class="lantern-tassel"></span></div>
+    </div>
+
+    <span class="bfly" style="--x:8%;--y:82%;--s:.8;--dur:11s;--dl:-4s;--bc:#6cc4ea" aria-hidden="true">
+      <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </span>
+
+    <p class="eyebrow reveal">ការរង់ចាំ</p>
+    <h2 class="section-title reveal" style="--rd:.05s">រាប់ថយក្រោយ</h2>
+    <p class="sub reveal" style="--rd:.08s">រង់ចាំថ្ងៃមង្គលការរបស់យើងខ្ញុំ</p>
+
+    <div class="countdown reveal" style="--rd:.12s" id="countdown" role="timer" aria-label="ការរាប់ថយក្រោយរហូតដល់ថ្ងៃមង្គលការ">
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-d">00</span>
+        <span class="cd-label">ថ្ងៃ</span>
+      </div>
+      <span class="cd-colon" aria-hidden="true">:</span>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-h">00</span>
+        <span class="cd-label">ម៉ោង</span>
+      </div>
+      <span class="cd-colon" aria-hidden="true">:</span>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-m">00</span>
+        <span class="cd-label">នាទី</span>
+      </div>
+      <span class="cd-colon" aria-hidden="true">:</span>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-s">00</span>
+        <span class="cd-label">វិនាទី</span>
+      </div>
+    </div>
+
+    <p class="cd-msg" id="cd-msg" hidden>ថ្ងៃមង្គលការបានមកដល់ហើយ! 🎉</p>
+    <p class="date-line reveal" style="--rd:.16s">ថ្ងៃចន្ទ ទី១៨ ខែមករា ឆ្នាំ២០២៧ · រសៀលម៉ោង ៥:០០ នាទី</p>
+  </section>
+
+  <!-- =========================
+       4) GALLERY · រូបថតអនុស្សាវរីយ៍
+       ========================= -->
+  <section class="section gallery-sec" id="gallery">
+    <span class="flower" style="--x:82%;--y:3%;--s:.9;--c:#ffd98a;--d:9s" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><g fill="currentColor"><ellipse cx="32" cy="15" rx="7.5" ry="12"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(72 32 32)"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(144 32 32)"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(216 32 32)"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(288 32 32)"/></g><circle cx="32" cy="32" r="5.5" fill="#fff3cf"/></svg>
+    </span>
+    <span class="bfly" style="--x:6%;--y:12%;--s:.85;--dur:12s;--dl:-7s;--bc:#ffb3c7" aria-hidden="true">
+      <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </span>
+
+    <p class="eyebrow reveal">អនុស្សាវរីយ៍</p>
+    <h2 class="section-title reveal" style="--rd:.05s">រូបថតរបស់យើងខ្ញុំ</h2>
+    <svg class="ornament reveal" style="--rd:.1s" viewBox="0 0 320 32" fill="none" aria-hidden="true">
+      <path d="M4 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <path d="M220 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <g stroke="#ecc573" stroke-width="1.5" stroke-linecap="round">
+        <path d="M100 16c10 0 12-9 21-9 7 0 9 6 4 8-4 2-8-2-4-5"/>
+        <path d="M220 16c-10 0-12-9-21-9-7 0-9 6-4 8 4 2 8-2 4-5"/>
+        <path d="M112 16c7 6 16 8 24 3"/>
+        <path d="M208 16c-7 6-16 8-24 3"/>
+      </g>
+      <path d="M160 3l7 13-7 13-7-13z" fill="#ecc573"/>
+      <circle cx="160" cy="16" r="2.6" fill="#fff3cf"/>
+      <circle cx="143" cy="16" r="1.5" fill="#ecc573"/>
+      <circle cx="177" cy="16" r="1.5" fill="#ecc573"/>
+    </svg>
+
+    <div class="gallery">
+      <figure class="g-item wide zoomable reveal" style="--rd:.08s" tabindex="0" role="button" aria-label="ពង្រីករូបថត ១">
+        <img src="assets/photo1.jpg" loading="lazy" alt="លី សំណាង និង ឡុង ចាន់ចន្ទ ក្នុងសម្លៀកបំពាក់ប្រពៃណីខ្មែរមាស" width="1312" height="1199">
+        <figcaption class="g-tag">01 · សុភមង្គល</figcaption>
+      </figure>
+      <figure class="g-item zoomable reveal" style="--rd:.14s" tabindex="0" role="button" aria-label="ពង្រីករូបថត ២">
+        <img src="assets/photo2.jpg" loading="lazy" alt="លី សំណាង និង ឡុង ចាន់ចន្ទ ក្នុងពិធីមង្គលការ" width="1100" height="1467">
+        <figcaption class="g-tag">02 · ពិធីមង្គល</figcaption>
+      </figure>
+      <figure class="g-item zoomable reveal" style="--rd:.2s" tabindex="0" role="button" aria-label="ពង្រីករូបថត ៣">
+        <img src="assets/photo3.jpg" loading="lazy" alt="លី សំណាង និង ឡុង ចាន់ចន្ទ ថ្ងៃអាពាហ៍ពិព័រ" width="1100" height="1467">
+        <figcaption class="g-tag">03 · ស្នេហ៍និងស្មោះ</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- =========================
+       5) NAMES DESIGN · ឈ្មោះគូស្នេហ៍ (fullnamedesign)
+       ========================= -->
+  <section class="section names-sec" id="couple">
+    <p class="eyebrow reveal">គូស្នេហ៍</p>
+    <h2 class="section-title reveal" style="--rd:.05s">ឈ្មោះគូស្វាមីភរិយា</h2>
+
+    <figure class="names-art reveal" style="--rd:.1s">
+      <img src="assets/names.jpg" loading="lazy"
+           alt="លី សំណាង និង ឡុង ចាន់ចន្ទ — ឈ្មោះគូស្នេហ៍"
+           width="1800" height="1007">
+      <!-- មេអំប៉ៅ animations លើរូបឈ្មោះ -->
+      <span class="bfly" style="--x:76%;--y:12%;--s:.8;--dur:9s;--dl:-1s;--bc:#6cc4ea" aria-hidden="true">
+        <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="bfly" style="--x:12%;--y:56%;--s:.7;--dur:11s;--dl:-5s;--bc:#f0c76b" aria-hidden="true">
+        <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="bfly" style="--x:84%;--y:64%;--s:.75;--dur:10s;--dl:-7s;--bc:#f0c76b" aria-hidden="true">
+        <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </span>
+    </figure>
+
+    <p class="names-caption reveal" style="--rd:.14s">
+      <b>លី សំណាង</b> &amp; <b>ឡុង ចាន់ចន្ទ</b><br>
+      ថ្ងៃចន្ទ ទី១៨ ខែមករា ឆ្នាំ២០២៧ · រសៀលម៉ោង ៥:០០ នាទី
+    </p>
+  </section>
+
+  <!-- =========================
+       6) PROGRAM · កម្មវិធីពិធី
+       ✏️ EDIT: បង្ហាញម៉ោង/កម្មវិធីនៅទីនេះ
+       ========================= -->
+  <section class="section program-sec" id="program">
+    <p class="eyebrow reveal">កម្មវិធី</p>
+    <h2 class="section-title reveal" style="--rd:.05s">កម្មវិធីពិធីមង្គលការ</h2>
+    <svg class="ornament reveal" style="--rd:.1s" viewBox="0 0 320 32" fill="none" aria-hidden="true">
+      <path d="M4 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <path d="M220 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <g stroke="#ecc573" stroke-width="1.5" stroke-linecap="round">
+        <path d="M100 16c10 0 12-9 21-9 7 0 9 6 4 8-4 2-8-2-4-5"/>
+        <path d="M220 16c-10 0-12-9-21-9-7 0-9 6-4 8 4 2 8-2 4-5"/>
+        <path d="M112 16c7 6 16 8 24 3"/>
+        <path d="M208 16c-7 6-16 8-24 3"/>
+      </g>
+      <path d="M160 3l7 13-7 13-7-13z" fill="#ecc573"/>
+      <circle cx="160" cy="16" r="2.6" fill="#fff3cf"/>
+      <circle cx="143" cy="16" r="1.5" fill="#ecc573"/>
+      <circle cx="177" cy="16" r="1.5" fill="#ecc573"/>
+    </svg>
+
+    <!-- ✏️ EDIT: ប្តូរម៉ោង និងអត្ថបទកម្មវិធីតាមការពិត -->
+    <ol class="timeline">
+      <li class="tl-item reveal" style="--rd:.06s">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">៤:៣០ ល្ងាច</div>
+        <div class="tl-text">ភ្ញៀវមកដល់ និងថតរូបអនុស្សាវរីយ៍</div>
+      </li>
+      <li class="tl-item reveal" style="--rd:.12s">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">៥:០០ ល្ងាច</div>
+        <div class="tl-text">ពិធីមង្គលការចាប់ផ្តើម</div>
+      </li>
+      <li class="tl-item reveal" style="--rd:.18s">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">៦:០០ ល្ងាច</div>
+        <div class="tl-text">អាហារពេលល្ងាច</div>
+      </li>
+      <li class="tl-item reveal" style="--rd:.24s">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">៧:៣០ យប់</div>
+        <div class="tl-text">ពិធីជប់លៀង និងការសម្តែង</div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- =========================
+       7) VENUE · ទីតាំងពិធី
+       ✏️ EDIT: ប្តូរតំណ Google Maps និងអាសយដ្ឋាន
+       ========================= -->
+  <section class="section venue-sec" id="venue">
+    <p class="eyebrow reveal">ទីតាំង</p>
+    <h2 class="section-title reveal" style="--rd:.05s">ទីតាំងពិធី</h2>
+    <svg class="ornament reveal" style="--rd:.1s" viewBox="0 0 320 32" fill="none" aria-hidden="true">
+      <path d="M4 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <path d="M220 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <g stroke="#ecc573" stroke-width="1.5" stroke-linecap="round">
+        <path d="M100 16c10 0 12-9 21-9 7 0 9 6 4 8-4 2-8-2-4-5"/>
+        <path d="M220 16c-10 0-12-9-21-9-7 0-9 6-4 8 4 2 8-2 4-5"/>
+        <path d="M112 16c7 6 16 8 24 3"/>
+        <path d="M208 16c-7 6-16 8-24 3"/>
+      </g>
+      <path d="M160 3l7 13-7 13-7-13z" fill="#ecc573"/>
+      <circle cx="160" cy="16" r="2.6" fill="#fff3cf"/>
+      <circle cx="143" cy="16" r="1.5" fill="#ecc573"/>
+      <circle cx="177" cy="16" r="1.5" fill="#ecc573"/>
+    </svg>
+
+    <div class="venue-card reveal" style="--rd:.12s">
+      <div class="venue-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      </div>
+      <!-- ✏️ EDIT: សរសេរឈ្មោះទីតាំង និងអាសយដ្ឋានពេញលេញនៅទីនេះ -->
+      <h3 class="venue-name">ខេត្តព្រះវិហារ</h3>
+      <p class="venue-addr">សូមអញ្ជើញចូលរួមពិធីមង្គលការរបស់យើងខ្ញុំ</p>
+      <p class="venue-time">ថ្ងៃចន្ទ ទី១៨ មករា ២០២៧ · រសៀល ៥:០០ នាទី</p>
+
+      <div class="venue-actions">
+        <!-- ✏️ EDIT: ប្តូរ query ទៅទីតាំងពិត -->
+        <a class="btn-gold" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&amp;query=Preah+Vihear,+Cambodia">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          មើលផែនទី Google Maps
+        </a>
+      </div>
+    </div>
+
+    <!-- ✏️ EDIT: ប្តូរ q= ទៅទីតាំងពិត (ឧ. q=ឈ្មោះទីតាំង&z=15) -->
+    <div class="map-frame reveal" style="--rd:.16s">
+      <iframe src="https://maps.google.com/maps?q=Preah+Vihear,+Cambodia&amp;z=9&amp;output=embed"
+              loading="lazy" title="ផែនទីទីតាំងពិធី"
+              referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- =========================
+       8) WISHES · ផ្ញើពរជ័យ
+       ========================= -->
+  <section class="section wishes-sec" id="wishes">
+    <span class="flower" style="--x:2%;--y:6%;--s:1.1;--c:#ff9fb8;--d:8.5s" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><g fill="currentColor"><ellipse cx="32" cy="15" rx="7.5" ry="12"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(72 32 32)"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(144 32 32)"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(216 32 32)"/><ellipse cx="32" cy="15" rx="7.5" ry="12" transform="rotate(288 32 32)"/></g><circle cx="32" cy="32" r="5.5" fill="#ffd98a"/></svg>
+    </span>
+    <span class="bfly" style="--x:84%;--y:10%;--s:.9;--dur:10s;--dl:-3s;--bc:#6cc4ea" aria-hidden="true">
+      <svg viewBox="0 0 64 56"><g class="wing wing-l"><path d="M31.5 27C22 8 6 2 3 12c-3 9 7 18 28.5 18Z" fill="currentColor" opacity=".92"/><path d="M31.5 30.5C19 34 7 40 10.5 48c3.5 7 17-1 21-13.5Z" fill="currentColor" opacity=".78"/></g><g class="wing wing-r"><path d="M32.5 27C42 8 58 2 61 12c3 9-7 18-28.5 18Z" fill="currentColor" opacity=".92"/><path d="M32.5 30.5C45 34 57 40 53.5 48c-3.5 7-17-1-21-13.5Z" fill="currentColor" opacity=".78"/></g><ellipse cx="32" cy="29" rx="2" ry="9.5" fill="#4a2c12"/><path d="M30 20c-2-3-5-5-7-5M34 20c2-3 5-5 7-5" fill="none" stroke="#4a2c12" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </span>
+
+    <p class="eyebrow reveal">ពរជ័យ</p>
+    <h2 class="section-title reveal" style="--rd:.05s">ផ្ញើពរជ័យដល់គូស្នេហ៍</h2>
+    <svg class="ornament reveal" style="--rd:.1s" viewBox="0 0 320 32" fill="none" aria-hidden="true">
+      <path d="M4 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <path d="M220 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <g stroke="#ecc573" stroke-width="1.5" stroke-linecap="round">
+        <path d="M100 16c10 0 12-9 21-9 7 0 9 6 4 8-4 2-8-2-4-5"/>
+        <path d="M220 16c-10 0-12-9-21-9-7 0-9 6-4 8 4 2 8-2 4-5"/>
+        <path d="M112 16c7 6 16 8 24 3"/>
+        <path d="M208 16c-7 6-16 8-24 3"/>
+      </g>
+      <path d="M160 3l7 13-7 13-7-13z" fill="#ecc573"/>
+      <circle cx="160" cy="16" r="2.6" fill="#fff3cf"/>
+      <circle cx="143" cy="16" r="1.5" fill="#ecc573"/>
+      <circle cx="177" cy="16" r="1.5" fill="#ecc573"/>
+    </svg>
+
+    <form class="wish-form reveal" style="--rd:.12s" id="wishForm" autocomplete="off">
+      <label class="sr-only" for="wishName">ឈ្មោះរបស់អ្នក</label>
+      <input id="wishName" type="text" maxlength="30" placeholder="ឈ្មោះរបស់អ្នក" required>
+      <label class="sr-only" for="wishMsg">សារពរជ័យ</label>
+      <textarea id="wishMsg" maxlength="200" placeholder="សរសេរពរជ័យដ៏ផ្អែមល្ហែម…" required></textarea>
+      <button class="btn-gold" type="submit">ផ្ញើពរជ័យ 💌</button>
+    </form>
+
+    <div class="wish-list" id="wishList" aria-live="polite"></div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+       ========================= -->
+  <footer class="footer">
+    <svg class="ornament" viewBox="0 0 320 32" fill="none" aria-hidden="true">
+      <path d="M4 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <path d="M220 16h96" stroke="#d9ad55" stroke-opacity=".55" stroke-width="1"/>
+      <g stroke="#ecc573" stroke-width="1.5" stroke-linecap="round">
+        <path d="M100 16c10 0 12-9 21-9 7 0 9 6 4 8-4 2-8-2-4-5"/>
+        <path d="M220 16c-10 0-12-9-21-9-7 0-9 6-4 8 4 2 8-2 4-5"/>
+        <path d="M112 16c7 6 16 8 24 3"/>
+        <path d="M208 16c-7 6-16 8-24 3"/>
+      </g>
+      <path d="M160 3l7 13-7 13-7-13z" fill="#ecc573"/>
+      <circle cx="160" cy="16" r="2.6" fill="#fff3cf"/>
+      <circle cx="143" cy="16" r="1.5" fill="#ecc573"/>
+      <circle cx="177" cy="16" r="1.5" fill="#ecc573"/>
+    </svg>
+
+    <p class="footer-thanks">សូមអរគុណដែលបានចូលរួមអបអរសាទរ</p>
+    <p class="footer-names">លី សំណាង &amp; ឡុង ចាន់ចន្ទ</p>
+    <p class="footer-date">១៨ · ០១ · ២០២៧</p>
+    <p class="footer-heart">ធ្វើឡើងដោយស្នេហ៍ <span>♥</span></p>
+  </footer>
+</main>
+
+<!-- =========================================================
+     FLOATING FX LAYERS
+     ========================================================= -->
+<div id="sparkles" aria-hidden="true"></div>
+<div id="petals" aria-hidden="true"></div>
+
+<!-- 🎵 ចំរៀងផ្ទៃខាងក្រោយ — ដាក់ឯកសារនៅ assets/music.mp3 -->
+<audio id="bgm" loop preload="none">
+  <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ប៊ូតុងតន្ត្រី (fixed) -->
+<button class="music-fab" id="musicFab" type="button" data-music aria-label="បើក ឬបិទចំរៀង">
+  <span class="fab-disc" aria-hidden="true"></span>
+</button>
+
+<!-- TOAST -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="រូបភាពពង្រីក">
+  <button class="lb-close" type="button" aria-label="បិទ">✕</button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var $  = function (sel, ctx) { return (ctx || document).querySelector(sel); };
+  var $$ = function (sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); };
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* =====================================================
+     1) COVER → OPEN INVITATION
+     ===================================================== */
+  var cover   = $('#cover');
+  var openBtn = $('#openInvite');
+  var opened  = false;
+
+  function openInvitation() {
+    if (opened) return;
+    opened = true;
+
+    // ព្យាយាមចាក់ចំរៀងភ្លាមៗ (ត្រូវហៅក្នុង user-gesture សម្រាប់ iOS)
+    tryPlayMusic(false);
+
+    setTimeout(function () {
+      cover.classList.add('is-opening');
+      document.body.classList.remove('locked');
+      document.body.classList.add('opened');
+      window.scrollTo(0, 0);
+      // បង្ហាញ reveal សម្រាប់ផ្នែកដែលនៅក្នុងអេក្រង់
+      revealAll();
+    }, 380);
+
+    setTimeout(function () {
+      cover.style.display = 'none';
+    }, 1600);
+  }
+
+  if (openBtn) openBtn.addEventListener('click', openInvitation);
+
+  /* =====================================================
+     2) MUSIC (assets/music.mp3)
+     ===================================================== */
+  var audio = $('#bgm');
+  var musicBtns = $$('[data-music]');
+
+  function syncMusicUI(playing) {
+    musicBtns.forEach(function (b) { b.classList.toggle('playing', playing); });
+  }
+
+  function tryPlayMusic(showError) {
+    if (!audio) return;
+    var p = audio.play();
+    if (p && typeof p.then === 'function') {
+      p.then(function () { syncMusicUI(true); })
+       .catch(function () {
+         syncMusicUI(false);
+         if (showError) toast('សូមបញ្ចូលឯកសារចំរៀងនៅ assets/music.mp3');
+       });
+    } else {
+      syncMusicUI(true);
+    }
+  }
+
+  musicBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (!audio) return;
+      if (audio.paused) {
+        tryPlayMusic(true);
+      } else {
+        audio.pause();
+        syncMusicUI(false);
+      }
+    });
+  });
+
+  if (audio) {
+    audio.addEventListener('pause', function () { syncMusicUI(false); });
+    audio.addEventListener('error', function () { syncMusicUI(false); });
+  }
+
+  /* =====================================================
+     3) COUNTDOWN — 18 Jan 2027, 17:00 (UTC+7)
+     ===================================================== */
+  var TARGET = new Date('2027-01-18T17:00:00+07:00').getTime();
+  var cd = {
+    d: $('#cd-d'), h: $('#cd-h'), m: $('#cd-m'), s: $('#cd-s')
+  };
+  var cdMsg = $('#cd-msg');
+
+  function pad2(n) { return n < 10 ? '0' + n : String(n); }
+
+  function tickCountdown() {
+    if (!cd.d) return;
+    var diff = TARGET - Date.now();
+    if (diff <= 0) {
+      cd.d.textContent = '00';
+      cd.h.textContent = '00';
+      cd.m.textContent = '00';
+      cd.s.textContent = '00';
+      if (cdMsg) cdMsg.hidden = false;
+      return;
+    }
+    var total = Math.floor(diff / 1000);
+    cd.d.textContent = pad2(Math.floor(total / 86400));
+    cd.h.textContent = pad2(Math.floor((total % 86400) / 3600));
+    cd.m.textContent = pad2(Math.floor((total % 3600) / 60));
+    cd.s.textContent = pad2(total % 60);
+  }
+  tickCountdown();
+  setInterval(tickCountdown, 1000);
+
+  /* =====================================================
+     4) SCROLL REVEAL
+     ===================================================== */
+  var revealEls = $$('.reveal');
+  function revealAll() {
+    revealEls.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 0.92) el.classList.add('in-view');
+    });
+  }
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('in-view');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in-view'); });
+  }
+
+  /* =====================================================
+     5) PETALS · SPARKLES (generated)
+     ===================================================== */
+  var PETAL_PALETTES = [
+    ['#ffe9ef', '#ffb6c9', '#ec86a5'],
+    ['#fff1d8', '#ffd28a', '#e8a94a'],
+    ['#ffe3e3', '#ffa8a8', '#e26d6d'],
+    ['#fff6e0', '#ffe1a8', '#dfb25c']
+  ];
+
+  function buildPetals(container, count) {
+    if (!container || reduceMotion) return;
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < count; i++) {
+      var p = document.createElement('span');
+      p.className = 'petal';
+      var c = PETAL_PALETTES[Math.floor(Math.random() * PETAL_PALETTES.length)];
+      p.style.cssText =
+        '--x:' + (Math.random() * 100).toFixed(2) + 'vw;' +
+        '--s:' + (10 + Math.random() * 12).toFixed(1) + 'px;' +
+        '--d:' + (9 + Math.random() * 10).toFixed(1) + 's;' +
+        '--dl:-' + (Math.random() * 18).toFixed(1) + 's;' +
+        '--dx:' + (Math.random() * 160 - 80).toFixed(0) + 'px;' +
+        '--rot:' + (360 + Math.random() * 720).toFixed(0) + 'deg;' +
+        'background:radial-gradient(circle at 30% 30%,' + c[0] + ',' + c[1] + ' 45%,' + c[2] + ' 100%);';
+      frag.appendChild(p);
+    }
+    container.appendChild(frag);
+  }
+
+  function buildSparkles(container, count) {
+    if (!container || reduceMotion) return;
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < count; i++) {
+      var s = document.createElement('span');
+      s.className = 'sparkle';
+      s.style.cssText =
+        'left:' + (Math.random() * 100).toFixed(2) + '%;' +
+        'top:' + (Math.random() * 100).toFixed(2) + '%;' +
+        '--s:' + (6 + Math.random() * 13).toFixed(1) + 'px;' +
+        '--d:' + (2.2 + Math.random() * 3.4).toFixed(1) + 's;' +
+        '--dl:-' + (Math.random() * 6).toFixed(1) + 's;';
+      frag.appendChild(s);
+    }
+    container.appendChild(frag);
+  }
+
+  var isSmall = window.innerWidth < 600;
+  buildPetals($('#petals'), isSmall ? 12 : 18);
+  buildSparkles($('#sparkles'), isSmall ? 18 : 28);
+  buildSparkles($('#coverSparkles'), 22);
+
+  /* =====================================================
+     6) LIGHTBOX (letter + gallery)
+     ===================================================== */
+  var lightbox = $('#lightbox');
+  var lbImg    = $('#lbImg');
+  var lbClose  = $('.lb-close');
+
+  function openLightbox(img) {
+    if (!img || !lightbox) return;
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.alt || '';
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    if (lbClose) lbClose.focus();
+  }
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+    lbImg.src = '';
+  }
+
+  $$('.zoomable').forEach(function (el) {
+    el.addEventListener('click', function () {
+      var img = el.tagName === 'IMG' ? el : el.querySelector('img');
+      openLightbox(img);
+    });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        var img = el.tagName === 'IMG' ? el : el.querySelector('img');
+        openLightbox(img);
+      }
+    });
+  });
+
+  if (lightbox) {
+    lightbox.addEventListener('click', function (e) {
+      if (e.target === lightbox || (e.target.closest && e.target.closest('.lb-close'))) {
+        closeLightbox();
+      }
+    });
+  }
+  window.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
+  /* =====================================================
+     7) WISHES (localStorage)
+     ===================================================== */
+  var WISH_KEY = 'lysamnang-wedding-wishes-v1';
+  var DEFAULT_WISHES = [
+    { name: 'មិត្តភក្តិ', msg: 'សូមជូនពរឱ្យអ្នកទាំងពីរស្រលាញ់គ្នារហូតដល់ចាស់ និងមានសុភមង្គលពេញជីវិត 💛' },
+    { name: 'ក្រុមគ្រួសារ', msg: 'អបអរសាទរថ្ងៃមង្គលការ! សូមឲ្យជីវិតគូមានក្តីសុខ និងរីកចម្រើនគ្រប់យ៉ាង 🌸' }
+  ];
+
+  function loadWishes() {
+    try {
+      var raw = localStorage.getItem(WISH_KEY);
+      var list = raw ? JSON.parse(raw) : [];
+      return Array.isArray(list) ? list : [];
+    } catch (e) { return []; }
+  }
+  function saveWishes(list) {
+    try { localStorage.setItem(WISH_KEY, JSON.stringify(list)); } catch (e) {}
+  }
+
+  var wishListEl = $('#wishList');
+  function renderWishes() {
+    if (!wishListEl) return;
+    var saved = loadWishes().slice().reverse();
+    var all = saved.concat(DEFAULT_WISHES);
+    wishListEl.innerHTML = '';
+    all.forEach(function (w) {
+      var card = document.createElement('div');
+      card.className = 'wish-card';
+      var name = document.createElement('div');
+      name.className = 'wish-name';
+      name.textContent = w.name || 'ភ្ញៀវ';
+      var msg = document.createElement('p');
+      msg.className = 'wish-msg';
+      msg.textContent = w.msg || '';
+      card.appendChild(name);
+      card.appendChild(msg);
+      wishListEl.appendChild(card);
+    });
+  }
+
+  var wishForm = $('#wishForm');
+  if (wishForm) {
+    wishForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nameEl = $('#wishName');
+      var msgEl  = $('#wishMsg');
+      var name = nameEl.value.trim();
+      var msg  = msgEl.value.trim();
+      if (!name || !msg) { toast('សូមបំពេញឈ្មោះ និងសារពរជ័យ'); return; }
+      var list = loadWishes();
+      list.push({ name: name, msg: msg });
+      saveWishes(list);
+      nameEl.value = '';
+      msgEl.value = '';
+      renderWishes();
+      toast('សូមអរគុណសម្រាប់ពរជ័យរបស់អ្នក 💛');
+    });
+  }
+  renderWishes();
+
+  /* =====================================================
+     8) TOAST
+     ===================================================== */
+  var toastEl = $('#toast');
+  var toastTimer = null;
+  function toast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2600);
+  }
+
+})();
+</script>
+</body>
+</html>
